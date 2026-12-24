@@ -19,7 +19,10 @@ export const Baner = () => {
           Доставка с&nbsp;примеркой по&nbsp;Москве
         </h2>
         <div className="baner_text-content">
-          <p className="baner_text-grey">*Стоимость доставки — бесплатно.</p>
+          <p className="baner_text-grey">
+            *Стоимость доставки — бесплатно. <br /> *Оплата при получении, после
+            оформления заказа с вами свяжется менеджер для уточнения деталей.
+          </p>
           <p className="baner_text-description">
             Примеряйте, решайте, <br />
             оставайтесь с&nbsp;тем, что действительно ваше.
