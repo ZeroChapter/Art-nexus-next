@@ -10,6 +10,9 @@ export const revalidate = 0;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://art-nexus.ru"),
+  other: {
+    "p:domain_verify": "84677d840575750dc5ee775ae614c9de",
+  },
   title: {
     default: "Art Nexus — дизайнерская одежда",
     template: "%s | Art Nexus",
