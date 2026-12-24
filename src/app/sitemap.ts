@@ -1,15 +1,15 @@
 import type { MetadataRoute } from 'next';
 import type { Product } from '@/entities/product/model/type';
 import { CATALOG_REVALIDATE_SECONDS } from '@/shared/cacheConfig';
+import { SERVER_URL } from '@/shared/serverConfig';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://art-nexus.ru';
-const API_URL = process.env.API_INTERNAL_URL ?? SITE_URL;
 
 export const revalidate = 3600;
 
 async function safeGetProducts(): Promise<Array<{ id: string | number }>> {
   try {
-    const res = await fetch(`${API_URL}/api/goods/list`, {
+    const res = await fetch(`${SERVER_URL}/api/goods/list`, {
       next: { revalidate: CATALOG_REVALIDATE_SECONDS },
     });
     if (!res.ok) return [];
