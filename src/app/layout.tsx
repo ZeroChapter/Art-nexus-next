@@ -57,19 +57,12 @@ export const metadata: Metadata = {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     apple: [{ url: "/favicon.svg", type: "image/svg+xml" }],
   },
-  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
-  process.env.NEXT_PUBLIC_YANDEX_VERIFICATION
-    ? {
-        verification: {
-          ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION && {
-            google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
-          }),
-          ...(process.env.NEXT_PUBLIC_YANDEX_VERIFICATION && {
-            yandex: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION,
-          }),
-        },
-      }
-    : {}),
+  verification: {
+    yandex: "ad662601cdfc6d69",
+    ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION && {
+      google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+    }),
+  },
 };
 
 export default function RootLayout({
